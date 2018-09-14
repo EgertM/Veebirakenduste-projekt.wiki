@@ -17,8 +17,8 @@ Andmebaasid ja agregeeritud andmed
 Laadimisega viivtamine, login gravatariga(?)      
 Automaatteavitus                     
 
-Keskmise keerukusega võtted: 
+3. keskmise keerukusega võtted: 
 autentimine, kaart
 
-Keerukamad võtted: 
+4. Keerukamad võtted: 
 
