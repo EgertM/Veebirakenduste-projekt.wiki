@@ -13,7 +13,7 @@ Prototüüp (wireframe-s),
 Rakenduse üleslaadimine testkeskkonda,
 
 2. etapp:
-Wireframe HTML-ks
+Wireframe HTML-ks,
 Andmebaasid ja agregeeritud andmed,
 Laadimisega viivtamine, login gravatari, google ja facebookiga(?),
 Autoriseerimine,
