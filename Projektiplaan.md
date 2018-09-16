@@ -19,6 +19,12 @@ Automaatteavitus
 
 3. keskmise keerukusega võtted: 
 autentimine, kaart
-
+andmete surumine
+AJAX kasutamine
 4. Keerukamad võtted: 
-
+SSL kasutamine
+Külastajate statistika kogumine
+5. 
+Päringute arvu ja mahu piiramine
+Automaattestid
+Jõudlustestid
