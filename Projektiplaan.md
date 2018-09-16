@@ -15,6 +15,7 @@ Rakenduse üleslaadimine testkeskkonda
 2. etapp:
 Andmebaasid ja agregeeritud andmed       
 Laadimisega viivtamine, login gravatari, google ja facebookiga(?) 
+Autoriseerimine
 Mitmekeelne kasutajaliides     
 Automaatteavitus                     
 
