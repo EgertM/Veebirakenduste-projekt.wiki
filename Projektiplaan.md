@@ -11,6 +11,7 @@ Rakendus koodirepositooriumis,
 Projektiplaan,            
 Prototüüp (wireframe-s),
 Rakenduse üleslaadimine testkeskkonda,
+SSL tugi
 
 2. etapp:
 Wireframe HTML-ks,
