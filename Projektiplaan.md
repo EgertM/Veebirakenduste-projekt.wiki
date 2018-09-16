@@ -17,11 +17,12 @@ Andmebaasid ja agregeeritud andmed
 Laadimisega viivtamine, login gravatariga(?)      
 Automaatteavitus                     
 
-3. keskmise keerukusega võtted: 
+3. etapp: 
 autentimine, kaart
 andmete surumine
 AJAX kasutamine
-4. Keerukamad võtted: 
+
+4. etapp: 
 SSL kasutamine
 Külastajate statistika kogumine
 5. etapp: 
