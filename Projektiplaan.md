@@ -24,7 +24,7 @@ AJAX kasutamine
 4. Keerukamad võtted: 
 SSL kasutamine
 Külastajate statistika kogumine
-5. 
+5. etapp: 
 Päringute arvu ja mahu piiramine
 Automaattestid
 Jõudlustestid
