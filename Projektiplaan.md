@@ -7,27 +7,28 @@ Projekti arendatakse jooksvalt kodus, kuid samuti saadakse nädalas kokku kahel 
 Plaan etappide kaupa:
 
 1. etapp:
-Rakendus koodirepositooriumis          
-Projektiplaan                       
-Prototüüp (wireframe-s)               
-Rakenduse üleslaadimine testkeskkonda      
+Rakendus koodirepositooriumis,
+Projektiplaan,            
+Prototüüp (wireframe-s),
+Rakenduse üleslaadimine testkeskkonda,
 
 2. etapp:
-Andmebaasid ja agregeeritud andmed       
-Laadimisega viivtamine, login gravatari, google ja facebookiga(?) 
-Autoriseerimine
-Mitmekeelne kasutajaliides     
+Wireframe HTML-ks
+Andmebaasid ja agregeeritud andmed,
+Laadimisega viivtamine, login gravatari, google ja facebookiga(?),
+Autoriseerimine,
+Mitmekeelne kasutajaliides,
 Automaatteavitus                     
 
 3. etapp: 
-autentimine, kaart
-andmete surumine
+autentimine, kaart,
+andmete surumine,
 AJAX kasutamine
 
 4. etapp: 
-SSL kasutamine
+SSL kasutamine,
 Külastajate statistika kogumine
 5. etapp: 
-Päringute arvu ja mahu piiramine
-Automaattestid
+Päringute arvu ja mahu piiramine,
+Automaattestid,
 Jõudlustestid
