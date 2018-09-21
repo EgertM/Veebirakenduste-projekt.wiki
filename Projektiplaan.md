@@ -11,9 +11,9 @@ Rakendus koodirepositooriumis,
 Projektiplaan,            
 Prototüüp (wireframe-s),
 Rakenduse üleslaadimine testkeskkonda,
-SSL tugi
 
 2. etapp:
+SSL tugi
 Wireframe HTML-ks,
 Andmebaasid ja agregeeritud andmed,
 Laadimisega viivtamine, login gravatari, google ja facebookiga(?),
